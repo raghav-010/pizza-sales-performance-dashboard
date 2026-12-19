@@ -1,24 +1,27 @@
 # Pizza Sales Performance Dashboard
 
-An end-to-end data analytics project analyzing pizza sales data using **PostgreSQL** (data querying) and **Power BI** (dashboard & visualization).
+A comprehensive Power BI dashboard delivering actionable insights into pizza sales performance — covering revenue trends, order patterns, category and size distribution, and product-level performance analysis.
 
 ## 📊 Dashboard Preview
-![Pizza Sales Dashboard](your-screenshot-filename.png)
 
-## 🛠 Tools Used
-- PostgreSQL – data storage & SQL querying
-- Power BI Desktop – data modeling, DAX measures, visualization
-- DAX – calculated KPIs and measures
+![Pizza Sales Dashboard](dashboard-preview.png)
 
-## 📈 Key Features
-**KPIs Tracked**
+## 🛠 Tools & Technologies
+
+- **Power BI Desktop** — data modeling, DAX measures, and visualization
+- **DAX** — custom calculated KPIs and measures
+- **SQL** — data extraction and transformation
+
+## 📈 Key Performance Indicators
+
 - Total Revenue
 - Total Orders
 - Average Order Value
 - Total Pizzas Sold
 - Average Pizzas Per Order
 
-**Visual Analysis**
+## 📊 Visual Analysis
+
 - Monthly Revenue Trend
 - Orders by Day of Week
 - Sales Distribution by Pizza Category (%)
@@ -26,18 +29,11 @@ An end-to-end data analytics project analyzing pizza sales data using **PostgreS
 - Total Pizzas Sold by Size and Category
 - Revenue by Pizza Name (Treemap)
 
-**Top & Bottom Performer Insights**
-- Top/Worst Pizza by Revenue
-- Top/Worst Pizza by Orders
-- Top/Worst Pizza by Quantity Sold
+## 🏆 Top & Bottom Performer Insights
 
-**Interactivity**
-- Slicers for Month, Pizza Category, and Pizza Size
+- Top & Worst Performing Pizza by Revenue
+- Top & Worst Performing Pizza by Quantity Sold
 
-## 📂 Files
-- `pizza_dashboard.pbix` – Power BI report file
-- `pizza_sales.csv` / `.xlsx` – source dataset
-- SQL query files – data extraction/transformation logic
+## 🚀 How to Explore
 
-## 🚀 How to View
-Download the `.pbix` file and open it in [Power BI Desktop](https://www.microsoft.com/en-us/power-platform/products/power-bi/downloads) to explore the full interactive dashboard.
+Download the `.pbix` file from this repository and open it in [Power BI Desktop](https://www.microsoft.com/en-us/power-platform/products/power-bi/downloads) to explore the full dashboard.
